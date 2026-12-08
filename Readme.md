@@ -214,8 +214,6 @@ Beyond programming, I continuously develop leadership, communication, project ma
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github" />
-
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
 
 <br/><br/>
@@ -271,51 +269,3 @@ I'm open to collaboration, internship opportunities, and conversations about tec
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:172554,100:020617" />
 
 </div>
-'''
-
-workflow = '''name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: alfindsta15
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-'''
-
-(root / "README.md").write_text(readme, encoding="utf-8")
-(workflow_dir / "snake.yml").write_text(workflow, encoding="utf-8")
-
-zip_path = Path("/mnt/data/alfindsta15-github-profile.zip")
-with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-    for path in root.rglob("*"):
-        if path.is_file():
-            zf.write(path, path.relative_to(root))
-
-print(f"ZIP created: {zip_path}")
-print("Contents:")
-for path in root.rglob("*"):
-    if path.is_file():
-        print(path.relative_to(root))
