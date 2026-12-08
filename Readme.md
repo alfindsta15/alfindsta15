@@ -1,3 +1,11 @@
+from pathlib import Path
+import zipfile
+
+root = Path("/mnt/data/alfindsta15-github-profile")
+workflow_dir = root / ".github" / "workflows"
+workflow_dir.mkdir(parents=True, exist_ok=True)
+
+readme = r'''<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,40:172554,100:2563EB&text=ALFIN%20DESTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CREATIVE%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" />
 
@@ -261,3 +269,50 @@ I'm open to collaboration, internship opportunities, and conversations about tec
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:172554,100:020617" />
 
 </div>
+'''
+
+workflow = '''name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: alfindsta15
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push Snake to Output Branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+(root / "README.md").write_text(readme, encoding="utf-8")
+(workflow_dir / "snake.yml").write_text(workflow, encoding="utf-8")
+
+zip_path = Path("/mnt/data/alfindsta15-github-profile.zip")
+with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    for path in root.rglob("*"):
+        if path.is_file():
+            zf.write(path, path.relative_to(root))
+
+print(f"ZIP created: {zip_path}")
+print("Contents:")
+for path in root.rglob("*"):
+    if path.is_file():
+        print(path.relative_to(root))
