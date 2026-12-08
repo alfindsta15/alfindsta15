@@ -106,12 +106,21 @@ An AI-based project concept focused on connecting skills, learning needs, and ca
 
 ## GITHUB STATISTICS
 
-\<div align="center">   \<img     height="170"     src="[https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=alfindsta15\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&icon_color=3B82F6\&text_color=C9D1D9\&rank_icon=github)"     alt="GitHub Statistics"   />
+<div align="center">
 
-\<img  height="170"  src="[https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&text_color=C9D1D9)"  alt="Most Used Languages" />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github"
+    alt="GitHub Statistics"
+  />
 
-\</div>
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9"
+    alt="Most Used Languages"
+  />
 
+</div>
 ### How to Read the Statistics
 
 - **Total Contributions:** Activity recorded on GitHub, including qualifying commits, pull requests, and issues.
