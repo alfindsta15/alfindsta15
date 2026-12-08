@@ -1,198 +1,280 @@
+```markdown
+<div align="center">
 
-\<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,40:172554,100:2563EB&text=ALFIN%20DESTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CREATIVE%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:1e3a8a,100:2563eb&text=ALFIN%20DESTA&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Creative%20Developer&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:020617,50:1e3a8a,100:2563eb\&text=ALFIN%20DESTA\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Creative%20Developer\&descAlignY=58\&animation=fadeIn)" width="100%"/>
+<br/>
 
-\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Web+Information+Systems;Exploring+IoT+%26+Embedded+Systems;Developing+AI-driven+Applications;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=650\&lines=Building+Web+Information+Systems;Exploring+IoT+%26+Embedded+Systems;Developing+AI-driven+Applications;Turning+Ideas+Into+Digital+Solutions)" />
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Engineering+Web+Information+Systems;Exploring+IoT+%26+Artificial+Intelligence;Turning+Ideas+Into+Real+Solutions" />
 
-\<br/>
+<br/><br/>
 
-\<a href="[https://alfindsta.dev](https://alfindsta.dev)">Portfolio\</a> •
-\<a href="[https://github.com/alfindsta15](https://github.com/alfindsta15)">GitHub\</a> •
-\<a href="[https://www.linkedin.com/in/alfin-desta-fitrianto](https://www.linkedin.com/in/alfin-desta-fitrianto)">LinkedIn\</a> •
-\<a href="mailto\:alfin.23244\@mhs.unesa.ac.id">Email\</a>
+<a href="https://alfindsta.dev">
+  <img src="https://img.shields.io/badge/PORTFOLIO-alfindsta.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/alfindsta15">
+  <img src="https://img.shields.io/badge/GITHUB-alfindsta15-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/alfin-desta-fitrianto/">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=alfindsta15&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge](https://komarev.com/ghpvc/?username=alfindsta15\&label=PROFILE%20VIEWS\&color=2563eb\&style=for-the-badge)"/>
+<img src="https://komarev.com/ghpvc/?username=alfindsta15&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
 
-\</div>
+</div>
 
----
+<br/>
 
-## 👋 About Me
+## ABOUT ME
 
-I'm **Alfin Desta Fitrianto**, an Informatics Engineering student at Universitas Negeri Surabaya who enjoys building digital solutions across web development, Internet of Things, and artificial intelligence.
+<img align="right" width="280" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&theme=github_dark&hide_border=true&title_color=60A5FA&text_color=C9D1D9&bg_color=0D1117"/>
 
-My interests combine software engineering, system development, and creative problem-solving to turn ideas into functional applications.
+I'm **Alfin Desta Fitrianto**, an Informatics Engineering student at **Universitas Negeri Surabaya**.
 
-- 🎓 Informatics Engineering Student — Universitas Negeri Surabaya
-- 💻 Web & Information System Development
-- 🌐 Internet of Things & Embedded Systems
-- 🤖 Artificial Intelligence & Data Science
-- 🎨 UI/UX Design & Creative Development
-- 🤝 Open to collaboration, internships, and interesting tech projects
+I build digital solutions across web information systems, Internet of Things, and artificial intelligence. My interests lie in combining engineering, technology, and creative problem-solving to develop applications that address real-world needs.
 
-> "I never lose. I either win or learn."
+- Currently exploring Fullstack Development & DevOps.
+- Interested in Web Systems, IoT, AI & Data.
+- Experienced in organizational leadership and public speaking.
+- Open to collaboration, internships, and meaningful projects.
 
-🌐 **Explore my portfolio:** [alfindsta.dev](https://alfindsta.dev)
+<br clear="right"/>
 
----
+<div align="center">
 
-## 🧩 Areas of Interest
+> I never lose. I either win or learn.
 
-\<div align="center">
-
-| 🌐 Web & Systems |      🌊 IoT & Embedded     |   🤖 AI & Data   |
-| :--------------: | :------------------------: | :--------------: |
-|   Laravel & PHP  |           Arduino          |      Python      |
-|  React & Next.js |      ESP8266 / NodeMCU     | Machine Learning |
-|     REST API     | Sensors & Microcontrollers |        RAG       |
-| Database Systems |    Real-time Monitoring    | Image Processing |
-
-\</div>
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## AREAS OF EXPERTISE
 
-### Languages
+<table>
+<tr>
+<td width="33%" valign="top">
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=cpp,java,js,ts,python,php,go,dart&perline=8](https://skillicons.dev/icons?i=cpp,java,js,ts,python,php,go,dart\&perline=8)"/>
-\</p>
+### WEB & SYSTEMS
 
-### Web Development
+Building functional digital platforms and information systems.
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,laravel,tailwind,bootstrap&perline=9](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,laravel,tailwind,bootstrap\&perline=9)"/>
-\</p>
+- Fullstack Development
+- REST API
+- Database Systems
+- Admin Dashboards
+- Web Architecture
 
-### Database
+</td>
+<td width="33%" valign="top">
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,prisma&perline=6](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,prisma\&perline=6)"/>
-\</p>
+### IoT & EMBEDDED
 
-### IoT & AI
+Connecting hardware, sensors, and software for real-world applications.
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=arduino,opencv,python,pytorch,tensorflow&perline=5](https://skillicons.dev/icons?i=arduino,opencv,python,pytorch,tensorflow\&perline=5)"/> \</p>
+- Arduino
+- ESP8266 / NodeMCU
+- Microcontrollers
+- Sensor Integration
+- Real-time Monitoring
 
-### Cloud, DevOps & Tools
+</td>
+<td width="33%" valign="top">
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=docker,githubactions,azure,gcp,vercel,netlify,nginx,git,github,postman,figma&perline=8](https://skillicons.dev/icons?i=docker,githubactions,azure,gcp,vercel,netlify,nginx,git,github,postman,figma\&perline=8)"/>
-\</p>
+### AI & DATA
 
----
+Exploring intelligent applications and data-driven solutions.
 
-## 🚀 Selected Projects
+- Machine Learning
+- Recommender Systems
+- Retrieval-Augmented Generation
+- Image Processing
+- Data Analysis
 
-\<div align="center">
-
-\<a href="[https://github.com/alfindsta15](https://github.com/alfindsta15)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=alfindsta15&repo=replikasi_aqi&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=alfindsta15\&repo=replikasi_aqi\&theme=tokyonight\&hide_border=true)"/>
-\</a>
-
-\</div>
-
-### 🏘️ SIPAD
-
-Village Administration Service Platform for Malingmati Village.
-
-A web-based administrative platform connecting residents and village officials through digital services, verification workflows, and a RAG-based service requirement assistant.
-
-**Focus:** Web Information Systems · Smart Governance · RAG
-
-### 🌊 SIAGA BANJIR
-
-IoT-based flood monitoring and early warning system integrating sensors, embedded devices, and a real-time monitoring dashboard.
-
-**Focus:** IoT · ESP8266 · Sensors · Web Dashboard
-
-### 💧 Si Tirta
-
-Digital application project focused on water-related services and information.
-
-### 🎓 SkillBridge AI
-
-AI-powered career and skill recommendation project developed as a data science and generative AI learning initiative.
-
-### 🌐 Other Projects
-
-- FKMB UNESA — Organization website
-- Dekranasda Bojonegoro — MSME product catalog website
-- Ketupat Bot — Bot application
-- FRESH Field Booking — Online field booking system
-- Jatim Adventure — Web project
-- Personal Portfolio — [alfindsta.dev](https://alfindsta.dev)
-
-**Explore more:** [github.com/alfindsta15](https://github.com/alfindsta15)
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## TECHNOLOGY STACK
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=alfindsta15\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+**LANGUAGES**
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+<img src="https://skillicons.dev/icons?i=cpp,java,js,ts,php,python,go,dart&theme=dark" />
 
-\<br/>
+<br/><br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=alfindsta15&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=alfindsta15\&theme=tokyonight\&hide_border=true)"/>
+**FRONTEND & BACKEND**
 
-\</div>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,laravel,tailwind,bootstrap&theme=dark" />
 
----
+<br/><br/>
 
-## 🏆 GitHub Trophies
+**DATABASE & INFRASTRUCTURE**
 
-\<div align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,docker,nginx,apache&theme=dark" />
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=alfindsta15&theme=tokyonight&no-frame=true&row=1&column=7](https://github-profile-trophy.vercel.app/?username=alfindsta15\&theme=tokyonight\&no-frame=true\&row=1\&column=7)"/>
+<br/><br/>
 
-\</div>
+**AI, CLOUD & TOOLS**
 
----
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,arduino,azure,gcp,vercel,netlify,git,github,figma&theme=dark" />
 
-## 📈 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=alfindsta15&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=alfindsta15\&theme=tokyo-night\&hide_border=true\&area=true)"/>
-
-\</div>
+</div>
 
 ---
 
-## 🌱 Beyond Code
+## SELECTED PROJECTS
 
-- 🎤 Public Speaking
-- 🧠 Leadership & Organizational Management
-- 🤝 Team Collaboration
-- 🎯 Problem Solving
-- 📚 Continuous Learning
+Projects focused on building practical solutions through software engineering, IoT, and artificial intelligence.
+
+### 01 — SIPAD
+**Village Administration Service Platform**
+
+A web-based administrative platform designed to connect residents and village officials through integrated digital services.
+
+- Resident registration and population management.
+- Role-based dashboards and verification workflows.
+- WhatsApp notifications.
+- RAG-based Smart Service Requirement Assistant.
+
+`Laravel` `PHP` `MySQL` `React` `RAG`
+
+### 02 — SIAGA BANJIR
+**IoT-Based Flood Monitoring & Early Warning System**
+
+An IoT solution integrating embedded devices, sensors, and a web dashboard for monitoring water levels and providing early warnings.
+
+`ESP8266` `Arduino` `IoT` `Sensors` `Web Dashboard`
+
+### 03 — Si Tirta
+**Digital Water Service Application**
+
+A digital application project focused on water-related services and information.
+
+### 04 — FKMB UNESA
+**Organization Information System**
+
+An official organizational website supporting information dissemination, organizational identity, and digital communication.
+
+`Web Development` `UI/UX` `Fullstack`
+
+### 05 — Dekranasda Bojonegoro
+**MSME Product Catalog Platform**
+
+A digital catalog platform showcasing local MSME products, news, galleries, and administrative management.
+
+`Web Development` `Database` `Admin Dashboard`
+
+### 06 — SkillBridge AI
+**AI-Powered Career Recommendation**
+
+An AI career recommendation project developed through a Data Science and Generative AI internship program.
+
+`Python` `Machine Learning` `Recommendation System`
+
+<div align="center">
+
+<a href="https://alfindsta.dev">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-Visit_My_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-\<div align="center">
+## EXPERIENCE & LEADERSHIP
 
-## Let's Build Something Meaningful.
+| Period | Experience |
+|:---|:---|
+| 2026 | Data Science & Generative AI Intern — Celerates |
+| 2025 | Independent Internship — Dinas Kominfo Kabupaten Bojonegoro |
+| 2025–2026 | General Chair — FKMB UNESA |
+| 2025–2026 | Student Advocacy & Welfare Staff — BEM-FT UNESA |
+| 2025–2026 | Events Division — SUCCESS |
 
-Open to collaboration, internship opportunities, and conversations about technology.
+Beyond software development, I actively develop leadership, communication, project management, and teamwork skills through organizational activities.
 
-\<a href="[https://alfindsta.dev](https://alfindsta.dev)"> \<img src="[https://img.shields.io/badge/Visit%20My%20Portfolio-](https://img.shields.io/badge/Visit%20My%20Portfolio-) alfindsta.dev-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white"/> \</a>
+---
 
-\<a href="mailto\:alfin.23244\@mhs.unesa.ac.id"> \<img src="[https://img.shields.io/badge/Contact%20Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contact%20Me-Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+## GITHUB STATISTICS
 
-\<br/>\<br/>
+<div align="center">
 
-*"I never lose. I either win or learn."*
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563eb,100:020617\&height=120\&section=footer)"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9"/>
 
-\</div>
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=alfindsta15&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
+
+</div>
+
+---
+
+## CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alfindsta15&bg_color=0D1117&color=60A5FA&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+
+</div>
+
+---
+
+## GITHUB TROPHIES
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=alfindsta15&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6"/>
+
+</div>
+
+---
+
+## BEYOND CODE
+
+Technology is only one part of my journey.
+
+- Public Speaking & Master of Ceremony
+- Organizational Leadership
+- Project & Event Management
+- Team Collaboration
+- Creative Problem Solving
+- Continuous Learning
+
+---
+
+<div align="center">
+
+## LET'S BUILD SOMETHING MEANINGFUL.
+
+I'm open to collaboration, internship opportunities, and conversations about technology.
+
+<br/>
+
+<a href="https://alfindsta.dev">
+<img src="https://img.shields.io/badge/WEBSITE-alfindsta.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="mailto:alfin.23244@mhs.unesa.ac.id">
+<img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/alfindsta_/">
+<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**"I never lose. I either win or learn."**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:172554,100:020617"/>
+
+</div>
+```
