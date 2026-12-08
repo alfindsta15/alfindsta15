@@ -1,32 +1,109 @@
-<div align="center">
+from pathlib import Path
+import zipfile
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,40:172554,100:2563EB&text=ALFIN%20DESTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=INFORMATICS%20ENGINEERING%20STUDENT&descAlignY=58&descSize=15&animation=fadeIn" />
+root = Path("/mnt/data/alfindsta15-github-profile")
+workflow_dir = root / ".github" / "workflows"
+workflow_dir.mkdir(parents=True, exist_ok=True)
 
-# Hi, I'm Alfin Desta Fitrianto 👋
+readme = r'''<div align="center">
 
-**Informatics Engineering Student | Software Developer | Technology Enthusiast**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,40:172554,100:2563EB&text=ALFIN%20DESTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CREATIVE%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-alfindsta.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alfindsta.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-alfindsta15-181717?style=for-the-badge&logo=github)](https://github.com/alfindsta15)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Engineering+Web+Information+Systems;Exploring+IoT+%26+Artificial+Intelligence;Turning+Ideas+Into+Real+Solutions" />
+
+<br/><br/>
+
+<a href="https://alfindsta.dev">
+<img src="https://img.shields.io/badge/PORTFOLIO-alfindsta.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://github.com/alfindsta15">
+<img src="https://img.shields.io/badge/GITHUB-alfindsta15-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=alfindsta15&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
 
 </div>
+
+<br/>
 
 ---
 
 ## ABOUT ME
 
+<img align="right" width="250" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&theme=github_dark&hide_border=true&title_color=60A5FA&text_color=C9D1D9&bg_color=0D1117" />
+
 I'm **Alfin Desta Fitrianto**, an Informatics Engineering student at **Universitas Negeri Surabaya**.
 
 I enjoy building digital solutions through software engineering, web development, Internet of Things, and artificial intelligence.
 
-My interests include developing practical applications, designing system architectures, integrating intelligent technologies, and creating solutions that address real-world problems.
+My goal is to combine technology, engineering, and creativity to develop meaningful applications that solve real-world problems.
 
 - 🎓 Informatics Engineering Student at Universitas Negeri Surabaya.
-- 💻 Interested in Software Engineering and Full-Stack Development.
-- 🤖 Exploring Artificial Intelligence and Retrieval-Augmented Generation (RAG).
-- 🌐 Interested in Internet of Things and Embedded Systems.
-- 🚀 Building technology-driven projects and digital products.
+- 💻 Exploring Fullstack Development.
+- ⚙️ Learning DevOps Engineering.
+- 🌐 Interested in Web Systems and IoT.
+- 🤖 Exploring Artificial Intelligence and Data Science.
+- 🤝 Open to collaboration and software development projects.
+
+<br clear="right"/>
+
+<div align="center">
+
+> I never lose. I either win or learn.
+
+</div>
+
+---
+
+## AREAS OF INTEREST
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### WEB DEVELOPMENT
+
+Building modern web applications and information systems.
+
+- Fullstack Development
+- REST API
+- Database Management
+- Web Architecture
+- UI/UX Implementation
+
+</td>
+<td width="33%" valign="top">
+
+### IoT & EMBEDDED
+
+Integrating hardware, sensors, and software.
+
+- Arduino
+- ESP8266 / NodeMCU
+- Microcontrollers
+- Sensor Integration
+- Real-time Monitoring
+
+</td>
+<td width="33%" valign="top">
+
+### AI & DATA
+
+Exploring intelligent applications and data-driven solutions.
+
+- Machine Learning
+- Retrieval-Augmented Generation
+- Image Processing
+- Data Analysis
+- Recommendation Systems
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -34,73 +111,102 @@ My interests include developing practical applications, designing system archite
 
 <div align="center">
 
-### Programming Languages
+### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=php,js,ts,python,java,cpp,html,css" />
+<img src="https://skillicons.dev/icons?i=cpp,java,js,ts,php,python,go,dart&theme=dark" />
 
-### Frameworks & Libraries
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=laravel,react,nextjs,nodejs,tailwind,vite" />
+### FRONTEND & BACKEND
 
-### Database & Tools
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,laravel,tailwind,bootstrap&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,docker,postman,vscode,figma" />
+<br/><br/>
 
-### AI & IoT
+### DATABASE & INFRASTRUCTURE
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,fastapi" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,docker,nginx,apache&theme=dark" />
+
+<br/><br/>
+
+### AI, CLOUD & DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,arduino,azure,gcp,vercel,netlify,git,github,figma&theme=dark" />
 
 </div>
 
 ---
 
-## FEATURED PROJECTS
+## SELECTED PROJECTS
 
-### 01. SIPAD — Village Administration Service System
+### 01. SIPAD
+**Village Administration Service Platform**
 
-A web-based village administration service system designed to improve administrative service processes.
+A web-based administrative service platform designed to facilitate digital administrative services between residents and village officials.
 
-- Online administrative applications.
-- Automated data validation.
+- Digital administrative service applications.
+- Population data validation.
+- Administrative verification workflows.
 - Application status monitoring.
-- AI-powered information assistant using RAG.
+- WhatsApp notifications.
+- RAG-based service requirement assistant.
 
-**Focus:** Laravel, React, MySQL, REST API, RAG.
+`Laravel` `PHP` `MySQL` `React` `RAG`
 
-### 02. SIAGA BANJIR — Flood Monitoring System
+### 02. SIAGA BANJIR
+**IoT-Based Flood Monitoring & Early Warning System**
 
-An IoT-based flood monitoring system that integrates sensor devices with a web dashboard.
+An Internet of Things project integrating sensors, microcontrollers, and a web dashboard to monitor water levels and provide early warnings.
 
-- Water-level monitoring.
-- Real-time telemetry.
-- Alert and notification system.
-- Remote monitoring dashboard.
-
-**Focus:** ESP8266, ESP32, MQTT, IoT, Web Development.
+`ESP8266` `Arduino` `IoT` `Sensors` `Web Dashboard`
 
 ### 03. Si Tirta
+**Digital Water Service Application**
 
-A digital solution focused on water-related monitoring and information management.
-
-**Focus:** Web Development and Information Systems.
+A digital application project focused on water-related services and information.
 
 ### 04. FKMB UNESA
+**Organization Information System**
 
-A digital project supporting organizational activities and information management.
+A website project supporting organizational identity, information dissemination, and digital communication.
 
-**Focus:** Web Development.
+`Web Development` `UI/UX` `Database`
 
 ### 05. Dekranasda Bojonegoro
+**MSME Product Catalog Platform**
 
-A digital platform concept supporting the promotion and discovery of local creative products.
+A digital catalog platform designed to showcase local MSME products and provide product information.
 
-**Focus:** Web Development and Digital Promotion.
+`Web Development` `Database` `Admin Dashboard`
 
 ### 06. SkillBridge AI
+**AI-Powered Career Recommendation**
 
-An AI-based project concept focused on connecting skills, learning needs, and career development.
+An AI-related project exploring career recommendations through data science and artificial intelligence.
 
-**Focus:** Artificial Intelligence and Web Development.
+`Python` `Machine Learning` `Recommendation System`
+
+<div align="center">
+
+<a href="https://alfindsta.dev">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## EXPERIENCE & LEADERSHIP
+
+| Period | Experience |
+|:---|:---|
+| 2026 | Data Science & Generative AI Intern — Celerates |
+| 2025 | Independent Internship — Dinas Kominfo Kabupaten Bojonegoro |
+| 2025–2026 | General Chair — FKMB UNESA |
+| 2025–2026 | Student Advocacy & Welfare Staff — BEM-FT UNESA |
+| 2025–2026 | Events Division — SUCCESS |
+
+Beyond programming, I continuously develop leadership, communication, project management, and teamwork skills through organizational activities.
 
 ---
 
@@ -108,27 +214,15 @@ An AI-based project concept focused on connecting skills, learning needs, and ca
 
 <div align="center">
 
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github"
-    alt="GitHub Statistics"
-  />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github" />
 
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9"
-    alt="Most Used Languages"
-  />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=alfindsta15&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 
 </div>
-### How to Read the Statistics
-
-- **Total Contributions:** Activity recorded on GitHub, including qualifying commits, pull requests, and issues.
-- **Repositories:** Public repositories available on the profile.
-- **Most Used Languages:** Programming languages detected in repositories, based on code size.
-- **Contribution Graph:** Daily contribution activity throughout the year.
-
-*Note: GitHub statistics are generated by an external service and may occasionally be unavailable or delayed.*
 
 ---
 
@@ -136,49 +230,92 @@ An AI-based project concept focused on connecting skills, learning needs, and ca
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/alfindsta15/alfindsta15/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/alfindsta15/alfindsta15/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
-
-### How to Read the Contribution Snake
-
-The animation visualizes the GitHub contribution calendar.
-
-- 🟦 **Empty or dark cells:** No recorded contributions on that day.
-- 🟩 **Colored cells:** Contributions were recorded on that day.
-- 🟩 **Increasing color intensity:** Indicates higher contribution activity.
-- 🐍 **Moving snake:** The snake animation travels across the contribution grid, consuming the contribution cells.
-
-**How to interpret it:**
-
-1. Each square represents one day.
-2. Each column represents a week.
-3. The color intensity indicates the relative number of contributions.
-4. The animation is a visual representation of the contribution calendar, not a measure of code quality or project complexity.
-
----
-
-## EXPERIENCE & LEADERSHIP
-
-- Active in student organizations and collaborative activities.
-- Interested in technology-based innovation and digital development.
-- Experienced in developing academic and personal software projects.
-- Continuously improving technical and problem-solving skills.
 
 ---
 
 ## BEYOND CODE
 
-When I'm not coding, I enjoy exploring new technologies, learning software development practices, experimenting with AI applications, and developing ideas into practical digital solutions.
+- 🎤 Public Speaking & Master of Ceremony
+- 👥 Organizational Leadership
+- 📋 Project & Event Management
+- 🤝 Team Collaboration
+- 💡 Creative Problem Solving
+- 📚 Continuous Learning
 
 ---
 
 <div align="center">
 
-### Let's Build Something Meaningful 🚀
+## LET'S BUILD SOMETHING MEANINGFUL.
 
-**Open to collaboration, learning opportunities, and interesting technology projects.**
+I'm open to collaboration, internship opportunities, and conversations about technology.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:020617&height=120&section=footer" />
+<br/>
+
+<a href="https://alfindsta.dev">
+<img src="https://img.shields.io/badge/WEBSITE-alfindsta.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://github.com/alfindsta15">
+<img src="https://img.shields.io/badge/GITHUB-alfindsta15-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**"I never lose. I either win or learn."**
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:172554,100:020617" />
 
 </div>
+'''
+
+workflow = '''name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: alfindsta15
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push Snake to Output Branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+'''
+
+(root / "README.md").write_text(readme, encoding="utf-8")
+(workflow_dir / "snake.yml").write_text(workflow, encoding="utf-8")
+
+zip_path = Path("/mnt/data/alfindsta15-github-profile.zip")
+with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    for path in root.rglob("*"):
+        if path.is_file():
+            zf.write(path, path.relative_to(root))
+
+print(f"ZIP created: {zip_path}")
+print("Contents:")
+for path in root.rglob("*"):
+    if path.is_file():
+        print(path.relative_to(root))
