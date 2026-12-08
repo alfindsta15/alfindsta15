@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,40:172554,100:2563EB&text=ALFIN%20DESTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CREATIVE%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" />
@@ -277,4 +276,3 @@ I'm open to collaboration, internship opportunities, and conversations about tec
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:172554,100:020617"/>
 
 </div>
-```
