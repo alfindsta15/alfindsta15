@@ -1,11 +1,4 @@
-from pathlib import Path
-import zipfile
-
-root = Path("/mnt/data/alfindsta15-github-profile")
-workflow_dir = root / ".github" / "workflows"
-workflow_dir.mkdir(parents=True, exist_ok=True)
-
-readme = r'''<div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,40:172554,100:2563EB&text=ALFIN%20DESTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CREATIVE%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" />
 
@@ -18,6 +11,7 @@ readme = r'''<div align="center">
 <a href="https://alfindsta.dev">
 <img src="https://img.shields.io/badge/PORTFOLIO-alfindsta.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
+
 <a href="https://github.com/alfindsta15">
 <img src="https://img.shields.io/badge/GITHUB-alfindsta15-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -50,12 +44,6 @@ My goal is to combine technology, engineering, and creativity to develop meaning
 - 🤝 Open to collaboration and software development projects.
 
 <br clear="right"/>
-
-<div align="center">
-
-> I never lose. I either win or learn.
-
-</div>
 
 ---
 
@@ -140,6 +128,7 @@ Exploring intelligent applications and data-driven solutions.
 ## SELECTED PROJECTS
 
 ### 01. SIPAD
+
 **Village Administration Service Platform**
 
 A web-based administrative service platform designed to facilitate digital administrative services between residents and village officials.
@@ -154,6 +143,7 @@ A web-based administrative service platform designed to facilitate digital admin
 `Laravel` `PHP` `MySQL` `React` `RAG`
 
 ### 02. SIAGA BANJIR
+
 **IoT-Based Flood Monitoring & Early Warning System**
 
 An Internet of Things project integrating sensors, microcontrollers, and a web dashboard to monitor water levels and provide early warnings.
@@ -161,11 +151,13 @@ An Internet of Things project integrating sensors, microcontrollers, and a web d
 `ESP8266` `Arduino` `IoT` `Sensors` `Web Dashboard`
 
 ### 03. Si Tirta
+
 **Digital Water Service Application**
 
 A digital application project focused on water-related services and information.
 
 ### 04. FKMB UNESA
+
 **Organization Information System**
 
 A website project supporting organizational identity, information dissemination, and digital communication.
@@ -173,6 +165,7 @@ A website project supporting organizational identity, information dissemination,
 `Web Development` `UI/UX` `Database`
 
 ### 05. Dekranasda Bojonegoro
+
 **MSME Product Catalog Platform**
 
 A digital catalog platform designed to showcase local MSME products and provide product information.
@@ -180,6 +173,7 @@ A digital catalog platform designed to showcase local MSME products and provide 
 `Web Development` `Database` `Admin Dashboard`
 
 ### 06. SkillBridge AI
+
 **AI-Powered Career Recommendation**
 
 An AI-related project exploring career recommendations through data science and artificial intelligence.
@@ -196,29 +190,17 @@ An AI-related project exploring career recommendations through data science and 
 
 ---
 
-## EXPERIENCE & LEADERSHIP
-
-| Period | Experience |
-|:---|:---|
-| 2026 | Data Science & Generative AI Intern — Celerates |
-| 2025 | Independent Internship — Dinas Kominfo Kabupaten Bojonegoro |
-| 2025–2026 | General Chair — FKMB UNESA |
-| 2025–2026 | Student Advocacy & Welfare Staff — BEM-FT UNESA |
-| 2025–2026 | Events Division — SUCCESS |
-
-Beyond programming, I continuously develop leadership, communication, project management, and teamwork skills through organizational activities.
-
----
-
 ## GITHUB STATISTICS
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Most Used Languages" />
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=alfindsta15&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+<img width="80%" src="https://streak-stats.demolab.com?user=alfindsta15&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak Statistics" />
 
 </div>
 
@@ -256,63 +238,13 @@ I'm open to collaboration, internship opportunities, and conversations about tec
 <a href="https://alfindsta.dev">
 <img src="https://img.shields.io/badge/WEBSITE-alfindsta.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
+
 <a href="https://github.com/alfindsta15">
 <img src="https://img.shields.io/badge/GITHUB-alfindsta15-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**"I never lose. I either win or learn."**
-
-<br/><br/>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:172554,100:020617" />
 
 </div>
-'''
-
-workflow = '''name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: alfindsta15
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-(root / "README.md").write_text(readme, encoding="utf-8")
-(workflow_dir / "snake.yml").write_text(workflow, encoding="utf-8")
-
-zip_path = Path("/mnt/data/alfindsta15-github-profile.zip")
-with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-    for path in root.rglob("*"):
-        if path.is_file():
-            zf.write(path, path.relative_to(root))
-
-print(f"ZIP created: {zip_path}")
-print("Contents:")
-for path in root.rglob("*"):
-    if path.is_file():
-        print(path.relative_to(root))
