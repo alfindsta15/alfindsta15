@@ -194,10 +194,6 @@ An AI-related project exploring career recommendations through data science and 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alfindsta15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfindsta15&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Most Used Languages" />
-
 <br/><br/>
 
 <img width="80%" src="https://streak-stats.demolab.com?user=alfindsta15&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak Statistics" />
